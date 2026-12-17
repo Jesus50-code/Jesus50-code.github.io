@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacta con Airport Web para resolver tus dudas y compartir tus consultas sobre viajes.">
+  <title>AIRPORT WEB | Contacto</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#10243e;--blue:#1769aa;--cyan:#36b7d8;--pale:#f2f7fb}
+    *{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;color:#26384b;background:#fff}
+    h1,h2,h3,.brand{font-family:'Manrope',sans-serif}
+    .navbar{background:#fff}
+    .brand{font-weight:800;letter-spacing:1.5px;color:var(--navy)!important}
+    .brand span{color:var(--cyan)}
+    .nav-link{font-weight:600;color:#40546b}
+    .nav-link:hover,.nav-link.active{color:var(--blue)}
+    .btn-main{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:12px 23px;font-weight:700}
+    .btn-main:hover{background:var(--navy);color:#fff}
+    .hero{min-height:350px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(7,25,46,.88),rgba(7,25,46,.38)),url('https://images.pexels.com/photos/46148/aircraft-jet-landing-cloud-46148.jpeg?auto=compress&cs=tinysrgb&w=1800') center/cover}
+    .hero h1{font-size:clamp(2.5rem,6vw,4.2rem);font-weight:800;line-height:1.08}
+    .hero p{font-size:1.08rem;color:#e4edf5;max-width:620px}
+    .eyebrow{color:#78d7ed;text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:700}
+    .section-kicker{color:var(--blue);font-size:.78rem;letter-spacing:2px;text-transform:uppercase;font-weight:800}
+    .section-title{font-weight:800;color:var(--navy)}
+    .contact-card{border:0;border-radius:16px;box-shadow:0 8px 30px #10243e12;height:100%}
+    .feature-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:14px;background:#e1f5fa;color:var(--blue);font-size:1.45rem}
+    .form-control,.form-select{min-height:49px;border-color:#dce5ed;border-radius:9px}
+    .form-control:focus,.form-select:focus{border-color:var(--cyan);box-shadow:0 0 0 .2rem #36b7d825}
+    textarea.form-control{min-height:150px}
+    .form-label{font-size:.86rem;font-weight:700;color:#53677d}
+    .contact-link{color:var(--blue);text-decoration:none;font-weight:700}
+    .contact-link:hover{color:var(--navy)}
+    .map-panel{min-height:220px;border-radius:18px;background:linear-gradient(135deg,#eaf5fb,#d9edf6);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+    footer{background:#0b1b2e;color:#b9c7d5}
+    footer a{color:#dce8f2;text-decoration:none}
+    footer a:hover{color:#78d7ed}
+    @media(max-width:767px){.hero{min-height:310px}}
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+  <div class="container py-2">
+    <a class="navbar-brand brand" href="airport_web.html">AIRPORT<span>WEB</span><small class="d-block" style="font:600 .58rem 'DM Sans';letter-spacing:3px;color:#71849a">VIAJA SIN LÍMITES</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+        <li class="nav-item"><a class="nav-link" href="airport_web.html#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="airport_web.html#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container py-5">
+    <div class="eyebrow mb-3">Estamos para ayudarte</div>
+    <h1>Hablemos de tu <span style="color:#78d7ed">próxima aventura.</span></h1>
+    <p class="mt-4 mb-0">¿Tienes alguna consulta, sugerencia o necesitas más información? Escríbenos. En Airport Web queremos acompañarte desde el primer paso de tu viaje.</p>
+  </div>
+</header>
+
+<main>
+  <section class="py-5">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <div class="section-kicker mb-2">Contáctanos</div>
+        <h2 class="section-title display-6">Estamos a un mensaje de distancia</h2>
+        <p class="text-secondary mx-auto" style="max-width:700px">Completa el formulario y cuéntanos cómo podemos ayudarte. También puedes comunicarte con nosotros a través de nuestro correo electrónico.</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-7">
+          <div class="card contact-card p-4 p-md-5">
+            <h3 class="h4 fw-bold mb-1" style="color:var(--navy)">Envíanos un mensaje</h3>
+            <p class="text-secondary small mb-4">Los campos marcados con * son obligatorios.</p>
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label">Nombre completo *</label>
+                  <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="correo" class="form-label">Correo electrónico *</label>
+                  <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@correo.com" required>
+                </div>
+                <div class="col-12">
+                  <label for="asunto" class="form-label">Asunto *</label>
+                  <select class="form-select" id="asunto" name="asunto" required>
+                    <option value="" selected disabled>Selecciona el motivo de tu consulta</option>
+                    <option>Información sobre destinos</option>
+                    <option>Información sobre aeropuertos</option>
+                    <option>Sugerencias</option>
+                    <option>Otro motivo</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="mensaje" class="form-label">Tu mensaje *</label>
+                  <textarea class="form-control" id="mensaje" name="mensaje" placeholder="Escribe aquí tu consulta..." required></textarea>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3 mt-4">
+                  <button type="submit" class="btn btn-main">Enviar mensaje <span aria-hidden="true">➜</span></button>
+                  <span class="small text-secondary">Te responderemos a través de tu correo.</span>
+                </div>
+                <div class="col-12">
+                  <div id="formNotice" class="alert alert-success d-none mb-0" role="status">¡Gracias por escribirnos! Este formulario es una demostración visual y no envía datos a un servidor.</div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="row g-3 h-100">
+            <div class="col-12">
+              <div class="card contact-card p-4">
+                <div class="feature-icon mb-3">✉️</div>
+                <h3 class="h5 fw-bold">Correo electrónico</h3>
+                <p class="text-secondary mb-2">Envíanos tus dudas o comentarios.</p>
+                <a class="contact-link" href="mailto:contacto@airportweb.com">contacto@airportweb.com</a>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="card contact-card p-4">
+                <div class="feature-icon mb-3">📍</div>
+                <h3 class="h5 fw-bold">Nuestra ubicación</h3>
+                <p class="text-secondary mb-0">Lima, Perú</p>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="card contact-card p-4">
+                <div class="feature-icon mb-3">🧭</div>
+                <h3 class="h5 fw-bold">¿En qué podemos ayudarte?</h3>
+                <p class="text-secondary mb-0">Consultas sobre destinos, información aeroportuaria, consejos de viaje y sugerencias para mejorar Airport Web.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-band py-5">
+    <div class="container py-3">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="section-kicker mb-2">Airport Web</div>
+          <h2 class="section-title display-6">Cada gran viaje comienza con una pregunta.</h2>
+          <p class="text-secondary mb-0">Estamos aquí para ayudarte a encontrar inspiración, conocer nuevos destinos y preparar tu próxima experiencia de viaje.</p>
+        </div>
+        <div class="col-lg-5">
+          <div class="map-panel">
+            <div>
+              <div class="feature-icon mx-auto mb-3">🌎</div>
+              <h3 class="h5 fw-bold" style="color:var(--navy)">Conectando viajeros</h3>
+              <p class="text-secondary mb-0">Lima, Perú · Viaja sin límites</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <div class="brand text-white fs-4">AIRPORT<span>WEB</span></div>
+        <p class="small mt-3">Conectamos tus ganas de viajar con nuevos destinos. Tu aventura comienza aquí.</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3 class="h6 text-white fw-bold">Explora</h3>
+        <ul class="list-unstyled small lh-lg">
+          <li><a href="airport_web.html#inicio">Inicio</a></li>
+          <li><a href="destinos.html">Destinos</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4">
+        <h3 class="h6 text-white fw-bold">Contacto</h3>
+        <p class="small mb-1">✉ contacto@airportweb.com</p>
+        <p class="small">📍 Lima, Perú</p>
+      </div>
+    </div>
+    <hr class="border-secondary mt-4">
+    <p class="small text-center mb-0">© 2026 Airport Web. Proyecto demostrativo de diseño web.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(event){
+    event.preventDefault();
+    if(!this.checkValidity()){
+      this.reportValidity();
+      return;
+    }
+    document.getElementById('formNotice').classList.remove('d-none');
+    this.reset();
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora los destinos de Airport Web y elige tu próximo viaje.">
+  <title>AIRPORT WEB | Explora destinos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#10243e;--blue:#1769aa;--cyan:#36b7d8;--pale:#f2f7fb}
+    body{font-family:'DM Sans',sans-serif;color:#26384b}
+    h1,h2,h3,.brand{font-family:'Manrope',sans-serif}
+    .navbar{background:#fff}.brand{font-weight:800;letter-spacing:1.5px;color:var(--navy)!important}
+    .brand span{color:var(--cyan)}.nav-link{font-weight:600;color:#40546b}
+    .btn-main{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:12px 23px;font-weight:700}
+    .btn-main:hover{background:var(--navy);color:#fff}
+    .hero{background:linear-gradient(90deg,rgba(7,25,46,.86),rgba(7,25,46,.25)),url('https://images.pexels.com/photos/46148/aircraft-jet-landing-cloud-46148.jpeg?auto=compress&cs=tinysrgb&w=1800') center/cover;min-height:340px;display:flex;align-items:center;color:white}
+    .hero h1{font-weight:800;font-size:clamp(2.4rem,5vw,4rem)}
+    .destination-card{border:0;border-radius:16px;overflow:hidden;box-shadow:0 8px 30px #10243e12;transition:.25s}
+    .destination-card:hover{transform:translateY(-5px);box-shadow:0 14px 35px #10243e20}
+    .destination-card img{height:220px;object-fit:cover}
+    .price{color:var(--blue);font-weight:800;font-size:1.15rem}
+    footer{background:#0b1b2e;color:#b9c7d5}footer a{color:#dce8f2;text-decoration:none}
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+  <div class="container py-2">
+    <a class="navbar-brand brand" href="airport_web.html">AIRPORT<span>WEB</span><small class="d-block" style="font:600 .58rem 'DM Sans';letter-spacing:3px;color:#71849a">VIAJA SIN LÍMITES</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+        <li class="nav-item"><a class="nav-link" href="airport_web.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="destinos.html">Destinos</a></li>
+        <li class="nav-item"><a class="nav-link" href="airport_web.html#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="hero">
+  <div class="container py-5">
+    <p class="text-uppercase fw-bold mb-2" style="letter-spacing:3px;color:#78d7ed">Inspírate y despega</p>
+    <h1>Descubre tu próximo destino</h1>
+    <p class="lead mb-4">Explora lugares increíbles y elige dónde comienza tu próxima aventura.</p>
+    <a href="airport_web.html#buscar" class="btn btn-main btn-lg">Buscar un vuelo →</a>
+  </div>
+</header>
+<main class="container py-5">
+  <div class="text-center mb-5">
+    <p class="text-primary text-uppercase fw-bold small" style="letter-spacing:2px">Destinos nacionales e internacionales</p>
+    <h2 class="fw-bold" style="color:#10243e">El mundo te espera</h2>
+    <p class="text-secondary">Selecciona un destino para llevarlo al buscador de vuelos.</p>
+  </div>
+  <div class="row g-4">
+    <div class="col-12 col-md-6 col-lg-4"><article class="card destination-card h-100">
+      <img src="https://images.pexels.com/photos/2440013/pexels-photo-2440013.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Paisaje de Cusco">
+      <div class="card-body"><div class="text-secondary small">Perú · Nacional</div><h3 class="h5 fw-bold">Cusco</h3><p class="text-secondary small">Historia, cultura y aventura cerca de Machu Picchu.</p><div class="price mb-3">Desde S/ 189</div><a class="btn btn-main w-100" href="airport_web.html?destino=Cusco%20(CUZ)#buscar">Elegir destino</a></div>
+    </article></div>
+    <div class="col-12 col-md-6 col-lg-4"><article class="card destination-card h-100">
+      <img src="https://images.pexels.com/photos/532826/pexels-photo-532826.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Vista urbana de Buenos Aires">
+      <div class="card-body"><div class="text-secondary small">Argentina · Internacional</div><h3 class="h5 fw-bold">Buenos Aires</h3><p class="text-secondary small">Gastronomía, arte, arquitectura y vida cultural.</p><div class="price mb-3">Desde S/ 699</div><a class="btn btn-main w-100" href="airport_web.html?destino=Buenos%20Aires%20(EZE)#buscar">Elegir destino</a></div>
+    </article></div>
+    <div class="col-12 col-md-6 col-lg-4"><article class="card destination-card h-100">
+      <img src="https://images.pexels.com/photos/338515/pexels-photo-338515.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Torre Eiffel en París">
+      <div class="card-body"><div class="text-secondary small">Francia · Internacional</div><h3 class="h5 fw-bold">París</h3><p class="text-secondary small">Romance, museos y encanto europeo.</p><div class="price mb-3">Desde S/ 2,450</div><a class="btn btn-main w-100" href="airport_web.html?destino=Par%C3%ADs%20(CDG)#buscar">Elegir destino</a></div>
+    </article></div>
+    <div class="col-12 col-md-6 col-lg-4"><article class="card destination-card h-100">
+      <img src="https://images.pexels.com/photos/2570063/pexels-photo-2570063.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Paisaje urbano de Santiago">
+      <div class="card-body"><div class="text-secondary small">Chile · Internacional</div><h3 class="h5 fw-bold">Santiago</h3><p class="text-secondary small">Ciudad, montañas y sabores para descubrir.</p><div class="price mb-3">Desde S/ 520</div><a class="btn btn-main w-100" href="airport_web.html?destino=Santiago%20(SCL)#buscar">Elegir destino</a></div>
+    </article></div>
+    <div class="col-12 col-md-6 col-lg-4"><article class="card destination-card h-100">
+      <img src="https://images.pexels.com/photos/2901209/pexels-photo-2901209.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Paisaje de Arequipa">
+      <div class="card-body"><div class="text-secondary small">Perú · Nacional</div><h3 class="h5 fw-bold">Arequipa</h3><p class="text-secondary small">Arquitectura de sillar y paisajes volcánicos.</p><div class="price mb-3">Consulta disponibilidad</div><a class="btn btn-main w-100" href="airport_web.html?destino=Arequipa%20(AQP)#buscar">Elegir destino</a></div>
+    </article></div>
+    <div class="col-12 col-md-6 col-lg-4"><article class="card destination-card h-100">
+      <img src="https://images.pexels.com/photos/1271619/pexels-photo-1271619.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Paisaje de Madrid">
+      <div class="card-body"><div class="text-secondary small">España · Internacional</div><h3 class="h5 fw-bold">Madrid</h3><p class="text-secondary small">Plazas, gastronomía y grandes museos.</p><div class="price mb-3">Consulta disponibilidad</div><a class="btn btn-main w-100" href="airport_web.html?destino=Madrid%20(MAD)#buscar">Elegir destino</a></div>
+    </article></div>
+  </div>
+</main>
+<footer class="py-4 mt-4"><div class="container d-flex flex-wrap justify-content-between gap-2"><span>© 2026 Airport Web. Proyecto demostrativo.</span><a href="contacto.html">Contacto</a> <a href="airport_web.html">Volver al inicio</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
